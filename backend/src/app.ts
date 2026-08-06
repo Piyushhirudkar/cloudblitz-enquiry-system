@@ -12,6 +12,17 @@ const app: Express = express();
 app.use(cors());
 app.use(express.json());
 
+// Root & Base API Info Routes
+app.get(['/', '/api'], (_req: Request, res: Response) => {
+  res.status(200).json({
+    message: 'Welcome to CloudBlitz Enquiry System Backend API 🚀',
+    status: 'ONLINE',
+    documentation: '/api/docs',
+    healthCheck: '/api/health',
+    timestamp: new Date().toISOString(),
+  });
+});
+
 // Health Check Route
 app.get('/api/health', (_req: Request, res: Response) => {
   res.status(200).json({
