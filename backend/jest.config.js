@@ -6,4 +6,11 @@ module.exports = {
   clearMocks: true,
   resetMocks: true,
   restoreMocks: true,
+  globals: {
+    'ts-jest': {
+      diagnostics: {
+        ignoreCodes: [151002],
+      },
+    },
+  },
 };
