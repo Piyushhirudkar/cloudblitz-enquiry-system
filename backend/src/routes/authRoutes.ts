@@ -1,0 +1,13 @@
+import { Router } from 'express';
+import { register, login, getMe } from '../controllers/authController';
+import { validate } from '../middlewares/validate';
+import { registerSchema, loginSchema } from '../schemas/authSchema';
+import { authenticateJWT } from '../middlewares/authMiddleware';
+
+const router = Router();
+
+router.post('/register', validate(registerSchema), register);
+router.post('/login', validate(loginSchema), login);
+router.get('/me', authenticateJWT, getMe);
+
+export default router;

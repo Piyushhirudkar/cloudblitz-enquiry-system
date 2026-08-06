@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="20" y1="10" x2="44" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FCD34D"/>
+    </linearGradient>
+    <filter id="shadow" x="8" y="8" width="48" height="48" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Rounded Square Icon Badge -->
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)"/>
+  
+  <!-- Cloud & Lightning Path -->
+  <g filter="url(#shadow)">
+    <path d="M19 38C15.6863 38 13 35.3137 13 32C13 28.9715 15.2447 26.4678 18.1793 26.0664C19.2618 20.8931 23.8055 17 29.25 17C34.0044 17 38.0827 20.0034 39.6385 24.2384C42.6695 24.6468 45 27.247 45 30.375C45 33.8268 42.2018 36.625 38.75 36.625H36" stroke="#93C5FD" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <polygon points="34,18 22,34 32,34 28,48 42,30 32,30" fill="url(#boltGrad)" stroke="#1E1B4B" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+</svg>
